@@ -6,15 +6,16 @@ return: `<user time="2017-03-10-T05:32:07Z" host="dn-064">`
 #### Child elements:
 <dl>
 <dt>username
-<dt>account-type
-<dt>capacity
+<dt>account-type<dd>unlimited|free
+<dt>capacity<dd>byte count account limit
 <dt>max-devices
 <dt>max-mobile-devices
 <dt>usage<dd>in bytes
-<dt>write-locked
-<dt>read-locked
+<dt>write-locked<dd>true|false
+<dt>read-locked<dd>true|false
 <dt>locked-cause
-<dt>enable-sync
+<dt>enable-sync<dd>true|false
+<dt>enable-foldershare<dd>true|false
 <dt>devices<dd>Collection of limited device objects
 </dl>
 
@@ -25,10 +26,8 @@ Content-Type: application/x-www-form-urlencoded
 ```
 post data:
 ```
-{
-  cid: "<device_id>",
-  type: "<device_type>",
-}
+  cid: <device_id>
+  type: <device_type>
 ```
 
 GET `base/<username>/[device_name]`
