@@ -26,6 +26,5 @@ header1: value1
 ..
 ```
 
-For http post request, post data is indicated as a javascript object. Format
-according to Content-Type before transmitting.
+For http post request, data need to be formatted according to Content-Type before transmitting.
 
