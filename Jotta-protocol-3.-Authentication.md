@@ -13,7 +13,7 @@ requests that need it.
 ```
 POST https://api.jottacloud.com/auth/v1/register
 Content-Type: application/x-www-form-urlencoded
-Authorization: Bearer xxxxxxxxxx ## TODO, verify this is a binary constant
+Authorization: Bearer c2xrZmpoYWRsZmFramhkc2xma2phaHNkbGZramhhc2xkZmtqaGFzZGxrZmpobGtq
 Accept: application/json
 ```
 post data: 
