@@ -16,7 +16,10 @@ Content-Type: application/x-www-form-urlencoded
 Authorization: Bearer xxxxxxxxxx ## TODO, verify this is a binary constant
 Accept: application/json
 ```
-post data: `{device_id: "123456789sssssssssssssssssss"}` (value doesn't matter?)
+post data: 
+```
+device_id: "123456789sssssssssssssssssss"  (value doesn't matter?)
+```
 
 Returns a `regres` json object containing `client_id` and `client_secret`
 
@@ -28,14 +31,11 @@ Accept: application/json
 ```
 post data:
 ```
-{
-  client_id: regres.client_id,
-  client_secret: regres.client_secret,
-  grant_type: 'PASSWORD',
+  client_id: regres.client_id
+  client_secret: regres.client_secret
+  grant_type: 'PASSWORD'
   username: 'email_or_jotta_login'
   password: 'shhhh'
-
-}
 ```
 
 Returns a `token` json object containing `access_token`, `expires_in` (seconds)
@@ -49,13 +49,10 @@ Accept: application/json
 ```
 post data:
 ```
-{
-  client_id: regres.client_id,
-  client_secret: regres.client_secret,
-  grant_type: 'REFRESH_TOKEN',
+  client_id: regres.client_id
+  client_secret: regres.client_secret
+  grant_type: 'REFRESH_TOKEN'
   refresh_token: token.refresh_token
-
-}
 ```
 Returns a new `token`
 
