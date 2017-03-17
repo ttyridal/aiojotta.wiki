@@ -8,7 +8,7 @@ jfs objects are exhanged as xml. The root element typically contains an origin m
 `<user time="2017-03-10-T05:32:07Z" host="dn-064">` (note bug, extra dash at end of date)
 
 Many jfs objects have a full/limited representation, typically returned in the limited
-version when listed i parents. those always present will be **bold** in the representation.
+version when listed i parents. those always present will be marked with a `*` in the representation.
 
 The first two path elements on a jotta path are treated spesially, a typical url is:
 ```
