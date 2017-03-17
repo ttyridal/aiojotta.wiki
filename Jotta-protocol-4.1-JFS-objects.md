@@ -92,4 +92,38 @@ return: `<folder name="....">`
 <dt>files<dd>Collection of limited folder objects
 <dt>metadata<dd>first, max, total, num_folders (total), num_files(total)
 </dl>
-                                                                           
+
+## File
+```
+POST <base>/.../<folder>/[file_name]
+Content-Type: application/octet-stream
+```
+post data: file content
+
+GET `base/.../[file_name]`
+
+GET `base/.../[file_name]?mode=bin&revision=[N]`
+
+return: `<file name="...." uuid="xxxxxxx-xxxx....">`
+
+return: binary-data if `mode=bin`
+
+The `<file>` object has one or two child elements in the limited
+representation: `<currentRevision>` and/or `<latestRevision>`
+
+The full representation contains `<path>` and `<abspath>`, and
+may additionally contain `<revisions>` containing one or more 
+`<revision>` elements
+
+#### Revision child elements:
+<dl>
+<dt>number<dd>revision number
+<dt>state<dd>COMPLETED | INCOMPLETE
+<dt>created<dd>
+<dt>modified<dd>
+<dt>mime<dd>
+<dt>mstyle<dd>
+<dt>size<dd>
+<dt>md5<dd>
+<dt>updated<dd>
+</dl>
