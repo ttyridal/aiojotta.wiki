@@ -3,7 +3,7 @@ GET `base/[username_or_email]`
 
 return: `<user time="2017-03-10-T05:32:07Z" host="dn-064">`
 
-Child elements
+#### Child elements:
 <dl>
 <dt>username
 <dt>account-type
@@ -34,6 +34,7 @@ post data:
 GET `base/<username>/[device_name]`
 
 return: `<device time="2017-01-30-T22:22:20Z" host="dn-236">`
+#### Child elements:
 <dl>
 <dt>*name
 <dt>display_name<dd>new
@@ -50,7 +51,7 @@ return: `<device time="2017-01-30-T22:22:20Z" host="dn-236">`
 The `name=Jotta, type=jotta` device is special and always present. It contains Archive, Shared, Sync mountpoints reflected in the gui
 Other devices are classified as _backup_, with the intent to one-way push from device
 
-## mountPoint
+## MountPoint
 ```
 POST <base>/<username>/<device_name>/[mount_name]
 Content-Type: application/x-www-form-urlencoded
@@ -60,6 +61,7 @@ post data: *empty*
 GET `base/<username>/<device_name>/[mount_name]`
 
 return: `<mountPoint time="2017-01-30-T22:22:20Z" host="dn-236">`
+#### Child elements:
 <dl>
 <dt>*name
 <dt>*size
@@ -73,7 +75,7 @@ return: `<mountPoint time="2017-01-30-T22:22:20Z" host="dn-236">`
 <dt>metadata<dd>first, max, total, num_folders (total), num_files(total)
 </dl>
 
-## folder
+## Folder
 ```
 POST <base>/<username>/<device_name>/<mount_name>/[folder_name]?mkDir=true
 Content-Type: application/x-www-form-urlencoded
@@ -83,6 +85,7 @@ post data: *empty*
 GET `base/<username>/<device_name>/<mount_name>/[folder_name]`
 
 return: `<folder name="....">`
+#### Child elements:
 <dl>
 <dt>path<dd>The path leading upto this object, ie /username/device
 <dt>abspath<dd>always equal to path?
