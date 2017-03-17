@@ -17,3 +17,15 @@ For us that means: a multitude of servers proposing different services, not alwa
 with a clear separation (and often, server B will happily answer requests (official)
 clients always direct to server A etc).
 It is a delightful soup of json, xml and html.
+
+## Notation
+http will be indicated as follow
+```
+METHOD url
+header1: value1
+..
+```
+
+For http post request, post data is indicated as a javascript object. Format
+according to Content-Type before transmitting.
+
