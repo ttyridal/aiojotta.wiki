@@ -19,8 +19,12 @@ url: `websocket.jottacloud.com`
 Communication is json objects
 
 After protocol upgrade, send:
-
-`{"SUBSCRIBE":{"path":"ALL","UA": "Desktop_Jottacloud.3.1.61.564.Windows_8.6.2.9200.x86_64"}}`
+```
+{"SUBSCRIBE":{
+  "path":"ALL",
+  "UA": "Desktop_Jottacloud.3.1.61.564.Windows_8.6.2.9200.x86_64"
+}}
+```
 
 At appropriate intervals send
 
