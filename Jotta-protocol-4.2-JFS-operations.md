@@ -14,6 +14,8 @@ return
 ## Download
 Same as getting the file-xml, add query parameter `mode=bin` and potentially `revision=<n>` (or you'll get the latest)
 
+http `Range` requests allowed
+
 ## Create Device
 ```
 POST https://jfs.jottacloud.com/<user>/[device_name]
