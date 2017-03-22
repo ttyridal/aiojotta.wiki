@@ -11,6 +11,9 @@ return
 <metadata/>
 ```
 
+## Latest
+`/jfs/<username>/Jotta/Latest?web=true&max=100&sort=updated`
+
 ## Download
 Same as getting the file-xml, add query parameter `mode=bin` and potentially `revision=<n>` (or you'll get the latest)
 
@@ -71,6 +74,8 @@ Additional possible headers
 ## Move
 
 ## Delete
+Mountpoint or folder:
+`POST /jfs/<username>/<device>/.../[item]?dl=true
 
 ## Share, global url (no security)
 
