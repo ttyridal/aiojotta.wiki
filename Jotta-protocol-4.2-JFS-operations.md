@@ -1,7 +1,18 @@
 ## Search
+Query parameter `search=<query>`, `first=0` `max=100` `asc=true`
+
+return
+```
+<searchresult>
+<files>
+ <file>
+ ..
+</files>
+<metadata/>
+```
 
 ## Download
-Same as getting the file-xml, add **mode=bin** query parameter and potentially **revision=<n>** (or you'll get the latest)
+Same as getting the file-xml, add query parameter `mode=bin` and potentially `revision=<n>` (or you'll get the latest)
 
 ## Create Device
 ```
