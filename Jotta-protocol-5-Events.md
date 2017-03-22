@@ -29,3 +29,149 @@ After protocol upgrade, send:
 At appropriate intervals send
 
 `{'PING': 'Ok'}`
+
+#### Server messages
+```
+{'SUBSCRIBE': {'LAST_UUID': 'xxxxxx-xxxx-xxxx-xxxx-xxxxxxxx', 'PATH': 'ALL'}}
+```
+
+```
+{'PONG': 'ok'}
+```
+```
+{'EVENT': {
+  'T': 'PATH', 
+  'A': '<username>', 
+  'TS': <timestamp>, 
+  'uuid': 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx', 
+  'D': {
+     'uuid': 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx', 
+     'x-id': '475869093777', 
+     'FROM': '/<username>/<device>/.../<item>'}, 
+  'unixnano': ssss.nnnn, 
+  'ST': 'RESTORE_MP', 
+  'U': '<username>'}, 
+'Length': 289}
+```
+Delete device
+```
+{'EVENT': {
+  'T': 'PATH', 
+  'A': '<username>', 
+  'TS': <timestamp>, 
+  'uuid': 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx', 
+  'D': {
+    'actorDevice': 'WEBAPP', 
+    'uuid': 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx', 
+    'x-id': '<someid>', 
+    'FROM': '/<username>/<device>/null'}, 
+  'unixnano': sssss.nnnn, 
+  'ST': 'DELETE_DEVICE', 
+  'U': '<username>'}, 
+'Length': 310}
+```
+```
+{'EVENT': {
+  'T': 'PATH', 
+  'A': '<username>', 
+  'TS': <timestamp>, 
+  'uuid': 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx', 
+  'D': {
+    'uuid': 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx', 
+    'x-id': '<someid>', 
+    'FROM': '/<username>/<device>/<mountpoint>'}, 
+  'unixnano': ssss.nnnnn, 
+  'ST': 'DELETE_MP', 
+  'U': '<username>'}, 
+'Length': 289}
+```
+```
+{'EVENT': {
+  'T': 'PATH', 
+  'A': '<username>', 
+  'TS': <timestamp>, 
+  'uuid': 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx', 
+  'D': {
+    'actorDevice': 'WEBAPP', 
+    'uuid': 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx', 
+    'x-id': '<someid>', 
+    'FROM': '/<username>/<device>/<mount>/.../<folder>'}, 
+    'unixnano': sssss.nnnn, 
+    'ST': 'DELETE_DIR', 
+    'U': '<username>'}, 
+'Length': 306}
+```
+```
+{"EVENT":{
+  "U":"<username>",
+  "A":"<username>",
+  "T":"PATH",
+  "ST":"DELETE", 
+  "TS":<timestamp>,
+  "D":{
+    "FROM":"/<username>/Jotta/Archive/<folder>/<file>",
+    "actorDevice":"WEBAPP",
+    "created":"<iso-time>",
+    "dfs":"<?????>",
+    "fileuuid":"<uuid>",
+    "md5":"<md5>",
+    "mimeType":"<mimetype>",
+    "modified":"<iso-time>",
+    "revision":"1",
+    "size":"377",
+    "updated":"<iso-time>",
+    "uuid":"<uuid>",
+    "x-id":"<someid>"},
+  "uuid":"<uuid>",
+  "unixnano":sssss.nnnn},
+"Length":592}
+```
+```
+{"EVENT":{
+  "U":"<username>",
+  "A":"<username>",
+  "T":"PATH",
+  "ST":"HARD_DELETE_FILE",
+  "TS":<timestamp>,
+  "D":{
+    "FROM":"/<username>/Jotta/Archive/<folder>/<file>",
+    "actorDevice":"WEBAPP",
+    "uuid":"<uuid>",
+    "x-id":"<someid>"},
+  "uuid":"<uuid>",
+  "unixnano":sssss.nnnnn},
+"Length":334}
+```
+share url
+```
+{"EVENT":{
+  "U":"<username>",
+  "A":"<username>",
+  "T":"PATH",
+  "ST":"SHARE_FILE",
+  "TS":<timestamp>,
+  "D":{
+    "FROM":"/<username>/Jotta/Archive/>folder>/<file>",
+    "actorDevice":"WEBAPP",
+    "uuid":"xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+    "x-id":"<someid>"},
+  "uuid":"xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxxc",
+  "unixnano":ssss.nnnn},"Length":328}
+```
+unshare url
+```
+{"EVENT":{
+  "U":"<username>",
+  "A":"<username>",
+  "T":"PATH",
+  "ST":"UNSHARE_FILE",
+  "TS":<timestamp>,
+  "D":{
+    "FROM":"/<username>/Jotta/Archive/<folder>/<file>",
+    "actorDevice":"WEBAPP",
+    "uuid":"xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxx",
+    "x-id":"<someid>"},
+  "uuid":"xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxx",
+  "unixnano":sssss.nnnn},
+  "Length":330}
+```
