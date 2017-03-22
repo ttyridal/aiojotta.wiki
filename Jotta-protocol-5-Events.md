@@ -38,6 +38,16 @@ At appropriate intervals send
 ```
 {'PONG': 'ok'}
 ```
+
+```
+{"EVENT":{"U":"<username>","A":"<username>","T":"PATH","ST":"NEW_UPLOAD","TS":<timestamp>,"D":{"FROM":"/<username>/Jotta/Archive/<folder>/<file>","actorDevice":"Jotta","created":"<iso-time>","dfs":"<????>","fileuuid":"<uuid>","md5":"<md5>","mimeType":"<mimetype>","modified":"<iso-time>","revision":"1","size":"377","updated":"<iso-time>","uuid":"<uuid>","x-id":"<someid>"},"uuid":"<uuid>","unixnano":sssss.nnnnn},"Length":593}
+```
+```
+{"EVENT":{"U":"<username>","A":"<username>","T":"PATH","ST":"CREATE_DIR","TS":<timestamp>,"D":{"FROM":"/<username>/Jotta/Archive/<folder>/<folder>","actorDevice":"WEBAPP","uuid":"<uuid>","x-id":"<someid>"},"uuid":"<uuid>","unixnano":sssss.nnnnn},"Length":324}
+```
+```
+{"EVENT":{"U":"<username>","A":"<username>","T":"PATH","ST":"CREATE_DEVICE","TS":<timestamp>,"D":{"FROM":"/<username>/<device>/null","uuid":"<uuid>","x-id":"<someid>"},"uuid":"<uuid>","unixnano":sssss.nnnnn},"Length":288}
+```
 ```
 {'EVENT': {
   'T': 'PATH', 
