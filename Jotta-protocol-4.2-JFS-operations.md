@@ -1,5 +1,8 @@
 ## Search
 
+## Download
+Same as getting the file-xml, add **mode=bin** query parameter and potentially **revision=<n>** (or you'll get the latest)
+
 ## Create Device
 ```
 POST https://jfs.jottacloud.com/<user>/[device_name]
