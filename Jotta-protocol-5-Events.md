@@ -49,6 +49,18 @@ At appropriate intervals send
 {"EVENT":{"U":"<username>","A":"<username>","T":"PATH","ST":"CREATE_DEVICE","TS":<timestamp>,"D":{"FROM":"/<username>/<device>/null","uuid":"<uuid>","x-id":"<someid>"},"uuid":"<uuid>","unixnano":sssss.nnnnn},"Length":288}
 ```
 ```
+{"EVENT":{"U":"","A":"","T":"PATH","ST":"MOVE_DIR","TS":,"D":{"FROM":"/<username>/Jotta/Sync/New folder","TO":"/<username>/Jotta/Sync/sharedfolder","actorDevice":"<devicename>","uuid":"","x-id":""},"uuid":"","unixnano":},"Length":361}
+```
+```
+{"EVENT":{"U":"","A":"","T":"META","ST":"INIT_SHARE_FOLDER","TS":,"D":{"FROM":"/<username>/Jotta/Sync/sharedfolder","members":"","owner":"<username>","shareId":"<uuid1>","uuid":"<uuid2>","x-id":"<someid>"},"uuid":"<uuid2>","unixnano":},"Length":380}
+```
+```
+{"EVENT":{"U":"<userid>","A":"<other_userid>","T":"META","ST":"ACCEPT_SHARE_FOLDER_INVITE","TS":,"D":{"FROM":"/<userid>/Jotta/Sync/sharedfolder","members":"<other_userid>","owner":"<userid>","shareId":"<uuid1>","uuid":"<uuid2>","x-id":""},"uuid":"<uuid2>","unixnano":},"Length":393}
+```
+```
+{"EVENT":{"U":"<userid>","A":"<other_userid>","T":"PATH","ST":"NEW_UPLOAD","TS":,"D":{"FROM":"/<userid>/Jotta/Sync/sharedfolder/thefile.rtf","actorDevice":"Jotta","created":"","dfs":"","fileuuid":"","md5":"","mimeType":"","modified":"","revision":"1","size":"377","updated":"","uuid":"<uuid>","x-id":"<someid>"},"uuid":"<uuid>","unixnano":sssss.nnnn},"Length":586}
+```
+```
 {'EVENT': {
   'T': 'PATH', 
   'A': '<username>', 
