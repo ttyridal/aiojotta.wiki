@@ -118,7 +118,7 @@ may additionally contain `<revisions>` containing one or more
 #### Revision child elements:
 <dl>
 <dt>number<dd>revision number
-<dt>state<dd>COMPLETED | INCOMPLETE
+<dt>state<dd>COMPLETED | INCOMPLETE | CORRUPT
 <dt>created<dd>
 <dt>modified<dd>
 <dt>mime<dd>
