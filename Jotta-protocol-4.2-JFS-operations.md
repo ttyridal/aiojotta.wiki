@@ -48,6 +48,8 @@ post data: *empty*
 Return: mountpoint-xml
 
 ## Upload file
+**deprecated** see separate section about uploads. This information remains for historical reference
+
 note different server name
 ```
 POST https://up.jottacloud.com/<user>/<device_name>/<mount_name>/..folder../[filename]?umode=nomultipart
